@@ -41,7 +41,12 @@ The Typescript project that integrates with Visual Studio Code.
 
 ### VS Code Module
 
-The .NET DLL that is loaded into the PowerShell Extension terminal. This includes the bulk of the functionality and the Named Pipe Server that accepts commands from the VS Code extension. 
+The .NET DLL that is loaded into the PowerShell Extension terminal. This includes the bulk of the functionality and the Named Pipe Server that accepts commands from the VS Code extension. This includes the implementation for features such as: 
+
+- Refactoring
+- Profiling
+- Code Decompilation
+- VS Code Automation Cmdlets
 
 ```
 ./HostInjection
