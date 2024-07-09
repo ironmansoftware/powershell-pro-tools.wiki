@@ -68,5 +68,5 @@ The Windows Form Designer executable.
 The bulk of the form designer parsing and generation logic. 
 
 ```
-./WinFormDesigner
+./FormDesigner
 ```
