@@ -5,7 +5,7 @@ This guide will instruct you on how to build the PowerShell Tools for Visual Stu
 - [.NET](https://dotnet.microsoft.com/en-us/download)
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/community/)
 
-   - Desktop Development Workload
+   - .NET Desktop Development Workload
    - Visual Studio Extensibility Workload
 - [InvokeBuild](https://github.com/nightroman/Invoke-Build)
 
