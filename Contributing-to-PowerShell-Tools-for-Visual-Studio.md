@@ -11,15 +11,7 @@ This guide will instruct you on how to build the PowerShell Tools for Visual Stu
 
 # Build Process
 
-You will need to build the `IronmanSoftwareHost` project before being able to run the PowerShell Pro Tools solution build. Run the following commands in PowerShell to do so. This is assuming that you are in the root of the source directory for this project.
-
-```powershell
-Push-Location IronmanPowerShellHost
-dotnet publish -f net472 -c Release .\IronmanPowerShellHost.csproj
-Pop-Location
-```
-
-Next, start Visual Studio as Administrator. Administrator access is required because the PowerShell Pro Tools build copies files into the Visual Studio directory for debugging purposes. 
+Start Visual Studio as Administrator. Administrator access is required because the PowerShell Pro Tools build copies files into the Visual Studio directory for debugging purposes. 
 
 Build the `PowerShellTools` project to build the Visual Studio 2019 extension and the `PowerShellTools.2022` to build the Visual Studio 2022 and later extension.  
 
